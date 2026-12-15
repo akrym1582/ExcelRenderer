@@ -18,8 +18,6 @@ on:
       - 'src/ExcelRenderer.Core/Pdf/GeneratedPdfFinalizer.cs'
       - 'src/ExcelRenderer.Core/Layout/SheetGeometry.cs'
       - 'tests/**'
-  schedule:
-    - cron: '23 3 * * 1'
   workflow_dispatch:
 
 permissions:
